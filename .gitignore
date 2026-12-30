@@ -1,8 +1,7 @@
 # --- 本地生成的证书与日志，不要提交 ---
-ca-bundle.crt
-git-ca-bundle.crt
 *.log
 debug.log
+初始配置/git-ca-bundle.crt
 
 # --- 系统与编辑器文件 ---
 .DS_Store
