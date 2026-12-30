@@ -1,0 +1,12 @@
+# --- 本地生成的证书与日志，不要提交 ---
+ca-bundle.crt
+git-ca-bundle.crt
+*.log
+debug.log
+
+# --- 系统与编辑器文件 ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
